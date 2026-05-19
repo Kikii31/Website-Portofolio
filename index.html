@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rakha Atha Farandi Saputra — Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo">R<span>.</span>AKHA</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hbg" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mob-menu" id="mob">
+      <a href="#home" onclick="cm()">Home</a>
+      <a href="#about" onclick="cm()">About</a>
+      <a href="#education" onclick="cm()">Education</a>
+      <a href="#skill" onclick="cm()">Skill</a>
+      <a href="#experience" onclick="cm()">Experience</a>
+      <a href="#project" onclick="cm()">Project</a>
+      <a href="#contact" onclick="cm()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="home">
+      <div class="hero-watermark-back">RPL</div>
+      <div class="r hero-main">
+        <h1 class="hero-portfolio">PORTFOLIO</h1>
+      </div>
+      <div class="hero-bottom r r2">
+        <p class="hero-desc">
+          Siswa Rekayasa Perangkat Lunak yang mempelajari dunia teknologi. Siap berkontribusi dan belajar untuk mengembangkan skill dan pengetahuan.
+        </p>
+        <div class="hero-btns">
+          <a href="#project" class="btn-r">Lihat Project</a>
+          <a href="#contact" class="btn-o">Hubungi Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="sec sec-white">
+      <div class="r">
+        <span class="sec-num">(02)</span>
+        <div class="sec-title">ABOUT</div>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo r r2">
+          <div class="photo-placeholder">
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#ccc"
+              stroke-width="1"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <img src="img/about.jpeg" alt="Foto Rakha Atha" class="photo-img" />
+          </div>
+          <div class="photo-tag">
+            Rakha Atha Farandi Saputra · Kelas XI RPL 1
+          </div>
+        </div>
+        <div class="about-text r r3">
+          <h2>Hi! My<br />name is<br /><em>Rakha</em></h2>
+          <div class="divider"></div>
+          <p>
+            Saya adalah siswa kelas XI jurusan Rekayasa Perangkat Lunak di SMKN
+            9 Medan dengan minat besar dalam dunia pengembangan teknologi.
+          </p>
+          <p>
+            Saat ini mengikuti lomba OSN-K bidang informatika tingkat provinsi
+            dan essay CodeFest 002
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-n">XI</div>
+              <div class="stat-l">Kelas RPL 1</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n">5+</div>
+              <div class="stat-l">Skill Teknis</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n">2+</div>
+              <div class="stat-l">Keikutsertaan Lomba</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="sec sec-dark">
+      <div class="r">
+        <span class="sec-num sec-num-d">(03)</span>
+        <div class="sec-title">EDUCATION</div>
+      </div>
+      <div class="edu-layout">
+        <div class="edu-photo r r2">
+          <div class="edu-ph">
+            <!-- <svg
+              width="64"
+              height="64"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#333"
+              stroke-width="1"
+            >
+              <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg> -->
+
+            <img src="img/logo-sekolah.png" alt="Logo SMKN 9 Medan" />
+          </div>
+        </div>
+        <div class="edu-entries r r3">
+          <div class="edu-entry">
+            <div class="edu-arrow">▶</div>
+            <div>
+              <div class="edu-name">
+                SMKN 9 Medan<br />Rekayasa Perangkat Lunak
+              </div>
+              <div class="edu-year">2024 — Sekarang</div>
+            </div>
+          </div>
+          <div class="edu-entry">
+            <div class="edu-arrow">▶</div>
+            <div>
+              <div class="edu-name">SMP — Brigjend Katamso 1 Medan</div>
+              <div class="edu-year">2021 — 2024</div>
+            </div>
+          </div>
+          <div class="edu-entry">
+            <div class="edu-arrow">▶</div>
+            <div>
+              <div class="edu-name">SD — Gusti Wijaya</div>
+              <div class="edu-year">2015 — 2021</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skill" class="sec sec-white">
+      <div class="r">
+        <span class="sec-num">(04)</span>
+        <div class="sec-title">SKILL</div>
+      </div>
+      <div class="skill-header-row">
+        <div class="skill-intro r r2">
+          <div class="skill-asterisk" aria-hidden="true">
+            <svg viewBox="0 0 100 100" width="100" height="100">
+              <g stroke="var(--red)" stroke-width="14" stroke-linecap="round">
+                <line x1="50" y1="10" x2="50" y2="90" />
+                <line x1="10" y1="50" x2="90" y2="50" />
+                <line x1="22" y1="22" x2="78" y2="78" />
+                <line x1="78" y1="22" x2="22" y2="78" />
+              </g>
+            </svg>
+          </div>
+          <p>
+            Teknologi yang saya kuasai selama pembelajaran di SMKN 9 Medan
+            jurusan RPL.
+          </p>
+          <div class="skill-tags-wrap">
+            <span class="stag">HTML</span><span class="stag">CSS</span>
+            <span class="stag">JavaScript</span><span class="stag">PHP</span>
+            <span class="stag">C++</span><span class="stag">MySQL</span>
+            <span class="stag">Java</span><span class="stag">Canva</span>
+          </div>
+        </div>
+        <div class="skill-bars r r3">
+          <div>
+            <div class="s-top">
+              <span class="s-name">HTML / CSS</span>
+              <span class="s-pct">85%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="85"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">JavaScript</span>
+              <span class="s-pct">45%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="45"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">PHP / Laravel</span>
+              <span class="s-pct">50%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="50"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">MySQL</span>
+              <span class="s-pct">70%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="70"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">Java</span>
+              <span class="s-pct">65%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="65"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">C++</span>
+              <span class="s-pct">80%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="80"></div></div>
+          </div>
+          <div>
+            <div class="s-top">
+              <span class="s-name">Canva</span>
+              <span class="s-pct">85%</span>
+            </div>
+            <div class="s-bar"><div class="s-fill" data-w="85"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="sec sec-gray">
+      <div class="r">
+        <span class="sec-num">(05)</span>
+        <div class="sec-title">EXPERIENCE</div>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-entries r r2">
+          <div class="exp-entry">
+            <div class="exp-star" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="var(--red)">
+                <path
+                  d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="exp-co">PENDAMPING GURU</div>
+              <div class="exp-role">
+                Membantu Guru Mengajar Adik Kelas · Jul – Nov 2025
+              </div>
+              <div class="exp-desc">
+                Mendampingi guru dalam proses pembelajaran, membantu adik kelas
+                memahami materi, dan memberikan bimbingan teknis terkait tugas
+                sekolah.
+              </div>
+            </div>
+          </div>
+          <div class="exp-entry">
+            <div class="exp-star" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="var(--red)">
+                <path
+                  d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"
+                />
+              </svg>
+            </div>
+            <div>
+              <div class="exp-co">SMKN 9 Medan — Proyek Kelas</div>
+              <div class="exp-role">Web Developer · 2023 – 2025</div>
+              <div class="exp-desc">Mengerjakan berbagai proyek baik Web, Program berbasis OOP (Java), MIT APP INVENTOR, Program C++, Desaign Canva, Android Berbasis Flutter.</div>
+            </div>
+          </div>
+        </div>
+        <div class="exp-photo r r3">
+          <div class="exp-ph">
+              <rect x="2" y="7" width="20" height="14" rx="2" />
+              <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+            </svg>
+            <img src ="img/experience.jpeg" alt="Ilustrasi Pengalaman Kerja" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+
+<section id="project" class="sec sec-white">
+  <div class="r">
+    <span class="sec-num">(06)</span>
+    <div class="sec-title">PROJECT</div>
+  </div>
+  <p class="project-intro r r2">
+    Proyek yang pernah saya kerjakan, baik tugas sekolah maupun mandiri.
+  </p>
+  
+  <div class="project-nav r r3">
+    <button class="p-nav-btn" id="p-prev" aria-label="Sebelumnya">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <button class="p-nav-btn" id="p-next" aria-label="Selanjutnya">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+  <div class="project-scroll-wrap" id="projectSlider">
+    <div class="project-track">
+      <!-- Card 01 -->
+      <div class="p-card">
+        <div class="p-thumb">
+          <img src="img/project1.png" alt="Website Kelas" />
+          <div class="p-badge">[ 01 ]</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title">Website Kelas</div>
+          <div class="p-desc">Website profil kelas modern dan terorganisir.</div>
+          <div class="p-tags">
+            <span class="p-tag">HTML</span><span class="p-tag">CSS</span><span class="p-tag">JS</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 02 -->
+      <div class="p-card">
+        <div class="p-thumb">
+          <img src="img/project2.png" alt="To-Do List" />
+          <div class="p-badge">[ 02 ]</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title">To-Do List</div>
+          <div class="p-desc">Kelola tugas harian dengan mudah.</div>
+          <div class="p-tags">
+            <span class="p-tag">HTML</span><span class="p-tag">CSS</span><span class="p-tag">JS</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 03 -->
+      <div class="p-card">
+        <div class="p-thumb">
+          <img src="img/project3.png" alt="Website Cafe" />
+          <div class="p-badge">[ 03 ]</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title">Website Cafe</div>
+          <div class="p-desc">Profil cafe digital yang menarik.</div>
+          <div class="p-tags">
+            <span class="p-tag">HTML</span><span class="p-tag">CSS</span><span class="p-tag">JS</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 04 -->
+      <div class="p-card">
+        <div class="p-thumb">
+          <img src="img/project4.png" alt="Website Bioskop" />
+          <div class="p-badge">[ 04 ]</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title">Website Bioskop</div>
+          <div class="p-desc">Sistem pemesanan tiket film online.</div>
+          <div class="p-tags">
+            <span class="p-tag">PHP</span><span class="p-tag">CSS</span><span class="p-tag">JS</span><span class="p-tag">MySQL</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 05 -->
+      <div class="p-card">
+        <div class="p-thumb">
+          <img src="img/project5.png" alt="Desain Kemasan" />
+          <div class="p-badge">[ 05 ]</div>
+        </div>
+        <div class="p-info">
+          <div class="p-title">Desain Kemasan</div>
+          <div class="p-desc">Kemasan produk profesional dengan Canva.</div>
+          <div class="p-tags">
+            <span class="p-tag">CANVA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="sec-contact-custom">
+      <div class="r">
+        <span class="sec-num num-contact-custom">(07)</span>
+        <div class="sec-title title-contact-custom">CONTACT</div>
+      </div>
+      <div class="contact-body">
+        <div class="r r2">
+          <h2 class="contact-sub">Hubungi<br />Saya</h2>
+          <p class="contact-p">
+            Tertarik berkolaborasi atau ingin mengetahui lebih lanjut? Hubungi
+            saya.
+          </p>
+          <div class="c-items">
+            <div class="c-row">
+              <div class="c-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <div class="c-label">Email</div>
+                <div class="c-val">
+                  <a href="mailto:rakhaafs95@gmail.com">rakhaafs95@gmail.com</a>
+                </div>
+              </div>
+            </div>
+            <div class="c-row">
+              <div class="c-icon">
+                <svg width="20" height="20" fill="white" viewBox="0 0 24 24">
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="c-label">GitHub</div>
+                <div class="c-val">
+                  <a href="https://github.com/Kikii31" target="_blank"
+                    >github.com/Kikii31</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="c-row">
+              <div class="c-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <div class="c-label">Lokasi</div>
+                <div class="c-val">Medan, Sumatera Utara</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="r r3">
+          <form class="contact-form" onsubmit="submitForm(event)">
+            <input type="text" placeholder="Nama Kamu" required />
+            <input type="email" placeholder="Email Kamu" required />
+            <textarea rows="4" placeholder="Pesan kamu..."></textarea>
+            <button type="submit" class="btn-wh">Kirim Pesan →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="ft-bar"></div>
+    <footer>
+      <div class="ft-top">
+        <div class="ft-brand">
+          <div class="ft-logo">R<span>.</span>AKHA</div>
+          <p>
+            Siswa RPL SMKN 9 Medan yang bersemangat membangun solusi digital.
+          </p>
+          <div class="ft-socials">
+            <a
+              href="mailto:rakhaafs95@gmail.com"
+              class="ft-social"
+              aria-label="Email"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/Kikii31"
+              target="_blank"
+              class="ft-social"
+              aria-label="GitHub"
+            >
+              <svg
+                width="18"
+                height="18"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="ft-col">
+          <h5>Navigasi</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#project">Project</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h5>Info Sekolah</h5>
+          <ul>
+            <li><span>SMKN 9 Medan</span></li>
+            <li><span>2024 – 2027</span></li>
+            <li><span>Rekayasa Perangkat Lunak</span></li>
+            <li><span>Medan, Sumatera Utara</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-bottom">
+        <div class="ft-copy">
+          © 2025 <span>Rakha Atha Farandi Saputra</span>. All rights reserved.
+        </div>
+        <div class="ft-back"><a href="#home">Back to Top ↑</a></div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
